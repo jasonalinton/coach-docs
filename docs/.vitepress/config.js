@@ -7,6 +7,10 @@ export default defineConfig({
   title: 'Coach',
   description: 'Documentation for the Coach app',
 
+  vite: {
+    server: { port: 5178, strictPort: true }
+  },
+
   themeConfig: {
     nav: [
       { text: 'Front-End', link: '/front-end/' },
