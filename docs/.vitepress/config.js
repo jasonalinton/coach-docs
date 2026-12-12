@@ -251,6 +251,49 @@ export default defineConfig({
                 },
               ]
             },
+            {
+              text: 'Dance',
+              collapsible: true,
+              collapsed: true,
+              items: [
+                { text: 'Overview', link: '/front-end/domains/physical/dance/' },
+                {
+                  text: 'Entities',
+                  collapsible: true,
+                  collapsed: true,
+                  items: [
+                    { text: 'Overview', link: '/front-end/domains/physical/dance/entities/' },
+                    { text: 'Dance Video', link: '/front-end/domains/physical/dance/entities/dance-video' },
+                    { text: 'Mark & Section', link: '/front-end/domains/physical/dance/entities/mark-and-section' },
+                    { text: 'Clip', link: '/front-end/domains/physical/dance/entities/clip' },
+                    { text: 'Dance Move', link: '/front-end/domains/physical/dance/entities/dance-move' },
+                    { text: 'Video Comparison', link: '/front-end/domains/physical/dance/entities/video-comparison' },
+                  ]
+                },
+                {
+                  text: 'Features',
+                  collapsible: true,
+                  collapsed: true,
+                  items: [
+                    { text: 'Overview', link: '/front-end/domains/physical/dance/features/' },
+                    { text: 'Video Library', link: '/front-end/domains/physical/dance/features/video-library' },
+                    { text: 'Video Player', link: '/front-end/domains/physical/dance/features/video-player' },
+                    { text: 'Marks & Sections', link: '/front-end/domains/physical/dance/features/marks-and-sections' },
+                    { text: 'Clips', link: '/front-end/domains/physical/dance/features/clips' },
+                    { text: 'Compare Videos', link: '/front-end/domains/physical/dance/features/compare-videos' },
+                    { text: 'Moves', link: '/front-end/domains/physical/dance/features/moves' },
+                  ]
+                },
+                {
+                  text: 'Components',
+                  collapsible: true,
+                  collapsed: true,
+                  items: [
+                    { text: 'Overview *', link: '/front-end/domains/physical/dance/components/' },
+                  ]
+                },
+              ]
+            },
           ]
         },
         {
