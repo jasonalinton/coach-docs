@@ -6,6 +6,10 @@ Mindset sits underneath every other domain. Nearly every time goals slip, a shif
 
 Briefings live in their own standalone mobile app, **coach-briefing**, which reads from and writes to the Coach database.
 
+## Mockups
+
+Clickable mockups of the Day briefing and de-briefing flows are in Figma: [Coach Briefings — Mockups](https://www.figma.com/design/QLGaXSxJ9VBxi7j0skjRvD). Open them in prototype mode to click through.
+
 ## Domain Purpose
 
 - Start each timeframe aligned with your goals and the reasons behind them
