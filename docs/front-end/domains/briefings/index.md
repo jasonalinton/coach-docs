@@ -8,7 +8,7 @@ Briefings live in their own standalone mobile app, **coach-briefing**, which rea
 
 ## Mockups
 
-Clickable mockups of the Day briefing and de-briefing flows are in Figma: [Coach Briefings — Mockups](https://www.figma.com/design/QLGaXSxJ9VBxi7j0skjRvD). Open them in prototype mode to click through.
+Clickable mockups of the Day briefing and de-briefing flows are in Figma: the [Briefing page of the Planner file](https://www.figma.com/design/ZIcjKF0ivbNHfUlgmsZ1Bv/Planner?node-id=4459-1964), in the "Coach Briefings app — mockups" section. Open them in prototype mode to click through.
 
 ## Domain Purpose
 
