@@ -53,10 +53,13 @@ There is no `Briefing` table yet. Today, briefing notes in the web planner are s
 | `Insecurity` | Insecurity busters |
 | `Reminder` | What has eased an issue or insecurity |
 | `Issue` / `Solution` | Potential issues |
+| `Gratitude` | Gratitude items from the daily briefing |
 | `Briefing` / `DeBriefing` | Free writing during a briefing or de-briefing |
 
+Blurbs of these types are read with `Blurb/GetBlurbsOfTypes`, which matches a blurb's primary type or any of its type tags.
+
 ::: info Planned
-There is no Gratitude blurb type yet. Gratitude items need either a new `Gratitude` type or a type tag on a `Blurb`.
+`Solution` (231) and `Gratitude` (232) are new types on the `feature/briefing-data` branch of the API, and need a migration that adds them to the `type` table. `Solution` was previously 185 in the enum, which is actually the Todo Mapping Type parent.
 :::
 
 ## Relationships

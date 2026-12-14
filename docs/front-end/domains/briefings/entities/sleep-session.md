@@ -40,15 +40,17 @@ The required amount of sleep, used to decide whether a night was enough and to c
 - A session is only imported from Apple Health if no session already exists for that date.
 - Apple Health stages (core, deep, REM, awake) map onto the duration fields. The full Apple Health sample is kept in `json`.
 
-::: info Current Behavior
-The tables exist but no sleep is stored yet. The only endpoint is a file upload (`Physical/UploadSleepSessiosn`).
-:::
+## Endpoints
+
+| Endpoint | Description |
+|---|---|
+| `Physical/GetSleepSessions` | Sessions whose `date` falls between `startAt` and `endAt` |
+| `Physical/SaveSleepSessions` | Saves a list of sessions. A session for a date that already exists is updated, not duplicated |
+| `Physical/GetSleepRequirement` | The current sleep requirement |
+| `Physical/UploadSleepSessiosn` | Older CSV upload |
 
 ::: info Planned
-Endpoints needed by the app:
-- Get sleep sessions for a date range
-- Save a sleep session (used by the Apple Health import)
-- Get the current sleep requirement
+The read, save and requirement endpoints are on the `feature/briefing-data` branch of the API and not yet released. No sleep is stored yet.
 :::
 
 ## Relationships
