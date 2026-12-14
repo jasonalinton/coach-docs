@@ -289,6 +289,47 @@ export default defineConfig({
           ]
         },
         {
+          text: 'Briefings',
+          collapsible: true,
+          collapsed: true,
+          items: [
+            { text: 'Overview', link: '/front-end/domains/briefings/' },
+            {
+              text: 'Entities',
+              collapsible: true,
+              collapsed: true,
+              items: [
+                { text: 'Overview', link: '/front-end/domains/briefings/entities/' },
+                { text: 'Briefing', link: '/front-end/domains/briefings/entities/briefing' },
+                { text: 'Sleep Session', link: '/front-end/domains/briefings/entities/sleep-session' },
+                { text: 'Substance Intake', link: '/front-end/domains/briefings/entities/substance-intake' },
+              ]
+            },
+            {
+              text: 'Features',
+              collapsible: true,
+              collapsed: true,
+              items: [
+                { text: 'Overview', link: '/front-end/domains/briefings/features/' },
+                { text: 'Briefing', link: '/front-end/domains/briefings/features/briefing' },
+                { text: 'De-briefing', link: '/front-end/domains/briefings/features/debriefing' },
+                { text: 'Rest Analysis', link: '/front-end/domains/briefings/features/rest-analysis' },
+                { text: 'Guided Meditation', link: '/front-end/domains/briefings/features/guided-meditation' },
+                { text: 'Insecurity Busters', link: '/front-end/domains/briefings/features/insecurity-busters' },
+                { text: 'Potential Issues', link: '/front-end/domains/briefings/features/potential-issues' },
+              ]
+            },
+            {
+              text: 'Components',
+              collapsible: true,
+              collapsed: true,
+              items: [
+                { text: 'Overview *', link: '/front-end/domains/briefings/components/' },
+              ]
+            },
+          ]
+        },
+        {
           text: 'Mental',
           collapsible: true,
           collapsed: true,
