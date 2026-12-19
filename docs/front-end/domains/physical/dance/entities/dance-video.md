@@ -20,7 +20,8 @@ A Dance Video is a video in the dance journal. The file itself is a **MediaAsset
 | `url` | string? | For `Url` videos |
 | `recordedAt` | datetime? | When it was filmed |
 | `durationSeconds` | decimal | Copied from the media once known |
-| `tempoBPM` | int? | Music tempo, used for counts (e.g. 180 for salsa) |
+| `tempoBpm` | decimal? | Music tempo, used for counts (e.g. 180 for salsa) |
+| `firstBeatMs` | int? | Time of the first "1" in the music. Counts start here: count = floor((positionMs − firstBeatMs) × tempoBpm ÷ 60000) mod 8 + 1 |
 | `createdAt` / `updatedAt` | datetime | Timestamps |
 
 ## Location
